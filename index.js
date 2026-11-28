@@ -21,6 +21,10 @@ app.get("/info", (req,res) => {
     res.send("Info page")
 })
 
+app.get("/product", (req,res)=> {
+    res.send("Product page")
+})
+
 const PORT = process.env.PORT || 3000;
 
 app.listen(PORT,()=>{
