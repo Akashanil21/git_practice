@@ -17,6 +17,9 @@ app.get("/about", (req,res)=> {
     res.send("About page")
 })
 
+app.get("/info", (req,res) => {
+    res.send("Info page")
+})
 
 const PORT = process.env.PORT || 3000;
 
